@@ -1,0 +1,20 @@
+# Timeline of the left-right cleavage: milestone events shaping the meaning of "left" and "right".
+# axis codes: ORIGIN, ECON, SOCIAL, ELECTORAL. Compiled from standard historiography
+# (Wikipedia "Left-right political spectrum"; Manifesto Project; Esping-Andersen 1990).
+year,event,axis,note
+1789,"French Estates-General / National Assembly seating",ORIGIN,"Supporters of the king sit right of the chair; revolutionaries sit left. The metaphor is born."
+1791,"Legislative Assembly formalizes 'the Left' and 'the Right'",ORIGIN,"French press begins routine use of gauche/droite as political labels."
+1848,"Revolutions of 1848 / Marx & Engels' Communist Manifesto",ECON,"Class conflict reframes 'left' around labor and socialism; 'right' around property and order."
+1871,"Paris Commune",ECON,"First workers' government; sharpens the socialist left vs conservative right divide."
+1917,"Russian Revolution",ECON,"Communism enters the hard left; splits socialists from communists worldwide."
+1922,"March on Rome (Italian Fascism)",SOCIAL,"Fascism defines a new authoritarian, nationalist far right."
+1933,"US New Deal begins",ECON,"American 'liberalism' shifts to mean active government; realigns the Democratic left."
+1936,"Spanish Civil War",SOCIAL,"Republic/left vs Nationalist/right becomes a global symbol of the cleavage."
+1945,"Post-war welfare-state consensus",ECON,"Beveridge/Keynes; both mainstream left and right accept a large social state."
+1979,"Thatcher elected (UK)",ECON,"Neoliberal turn: the right embraces markets, deregulation, privatization."
+1981,"Reagan inaugurated (US)",ECON,"Supply-side tax cuts; top US marginal rate falls from 70% toward 28% by 1988."
+1989,"Fall of the Berlin Wall",ECON,"Collapse of state socialism pushes the mainstream left toward the market ('Third Way')."
+1994,"'Third Way' / New Labour project",ELECTORAL,"Blair/Clinton move center-left parties rightward on economics (RILE toward zero)."
+2008,"Global financial crisis",ECON,"Revives economic-left critique; austerity vs stimulus splits the spectrum."
+2016,"Brexit vote & US populist realignment",SOCIAL,"Cultural/GAL-TAN axis rivals the economic axis; nationalist right surges."
+2020,"Pandemic-era state intervention",ECON,"Large fiscal expansion under both left and right governments blurs old economic lines."

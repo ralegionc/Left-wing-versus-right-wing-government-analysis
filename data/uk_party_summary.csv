@@ -1,0 +1,9 @@
+# UK Labour vs Conservative economic record (peer-reviewed + factcheck summary).
+# Source: Algarhi (2024), "Does the UK economy grow faster under a Conservative or Labour
+#   government?", Economics & Business Letters; via The Conversation (2024); Channel 4 FactCheck (2017).
+# 'edge' = which party the evidence favours, and whether it is statistically meaningful.
+metric,labour,conservative,edge,note
+Real GDP growth (per yr; since 1955),2.26,2.50,None - not significant,Growth nearly identical; Conservatives marginally higher but within noise.
+Unemployment,similar,similar,None - not significant,No meaningful 50-yr difference; post-1979 windows favour Labour.
+Inflation control,weaker,stronger,Conservatives - significant,Right govts cut inflation ~0.2 pp/yr more on average.
+Recession handling,steadier,more volatile,Labour - qualitative,Labour associated with more consistent performance through downturns.

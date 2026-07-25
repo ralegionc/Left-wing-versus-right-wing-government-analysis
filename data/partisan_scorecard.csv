@@ -1,0 +1,13 @@
+# Blinder & Watson (2016), "Presidents and the U.S. Economy: An Econometric Exploration",
+#   American Economic Review 106(4):1015-1045. Truman's elected term (1949) through Obama's
+#   first term (2013). p_value = probability the difference is due to chance.
+# Extra rows (corporate EPS, recession quarters) from CFRA Research / NBER via same Wikipedia page.
+# higher_is = which party a HIGHER value favors economically ("better" direction noted in code).
+metric,democrats,republicans,difference_pp,p_value,unit
+Real GDP growth,4.33,2.54,1.79,0.01,% per year
+Job creation rate,2.59,1.17,1.42,0.02,% per year
+Unemployment rate change,-0.83,1.09,1.92,0.01,pp per term
+Unemployment rate (level),5.64,6.01,0.38,0.62,%
+Inflation (GDP deflator),2.89,3.44,0.55,0.59,% per year
+Budget deficit,2.09,2.78,0.69,0.30,% of potential GDP
+S&P 500 annual return,8.35,2.70,5.65,0.15,% per year

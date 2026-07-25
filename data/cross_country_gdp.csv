@@ -1,0 +1,9 @@
+# Does the "left tenure = faster growth" pattern generalize? US vs UK.
+# left_minus_right = left party's avg annual real GDP growth minus right party's.
+# left_advantage_sig = is the within-country left-vs-right gap statistically significant?
+# NOTE: methods differ (US = presidential terms, Blinder-Watson; UK = annualised by government,
+#   Algarhi) so absolute levels are NOT directly comparable across countries. What IS comparable
+#   is the SIGN and SIGNIFICANCE of each country's internal left-vs-right gap.
+country,left_party,right_party,left_gdp,right_gdp,left_minus_right,left_advantage_sig,period,source
+United States,Democrats,Republicans,4.33,2.54,1.79,yes,1949-2013,Blinder & Watson 2016 (presidential terms)
+United Kingdom,Labour,Conservative,2.26,2.50,-0.24,no,1955-2020s,Algarhi 2024 (annualised by government)

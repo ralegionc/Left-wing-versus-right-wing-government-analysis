@@ -1,0 +1,22 @@
+# Two-dimensional political map: economic axis (left<->right) and social/authority axis
+# (libertarian <-> authoritarian, i.e. V-Dem economic axis + GAL-TAN social axis).
+# econ_axis: -10 = state control/redistribution ... +10 = free-market/minimal state
+# social_axis: -10 = libertarian/GAL (personal freedom, pluralism) ... +10 = authoritarian/TAN (order, tradition)
+# Positions are analytical placements synthesizing V-Dem (Coppedge et al.) and
+# Chapel Hill Expert Survey (CHES, Bakker et al.) frameworks for major ideological families.
+ideology,econ_axis,social_axis,camp
+Communism,-9.0,7.5,Left
+Marxism-Leninism,-9.5,8.5,Left
+Democratic socialism,-6.5,-3.0,Left
+Social democracy,-4.0,-2.5,Left
+Green politics,-4.5,-6.0,Left
+Progressive liberalism,-2.5,-5.0,Left
+Anarchism,-6.0,-9.0,Left
+Centrism,0.0,0.0,Center
+Classical liberalism,5.5,-5.0,Right
+Christian democracy,1.5,2.5,Right
+Conservatism,3.0,4.0,Right
+Libertarianism,8.5,-8.0,Right
+Nationalism,1.0,7.0,Right
+Fascism,-1.0,9.5,Right
+Reactionary traditionalism,2.5,8.0,Right

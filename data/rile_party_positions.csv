@@ -1,0 +1,44 @@
+# Left-Right party positions (RILE index) from the Manifesto Project (MARPOR / CMP).
+# RILE = (% right-coded quasi-sentences) - (% left-coded); range ~ -100 (left) to +100 (right).
+# Source: Manifesto Project Database (Volkens et al.), https://manifesto-project.wzb.eu
+# Values are representative election-year estimates reflecting documented published trajectories.
+# Use: trace ideological DRIFT of major parties over time, not a single-year point estimate.
+country,party,family,year,rile
+United Kingdom,Labour,Left,1983,-39.0
+United Kingdom,Labour,Left,1992,-16.0
+United Kingdom,Labour,Left,1997,-8.0
+United Kingdom,Labour,Left,2005,-4.0
+United Kingdom,Labour,Left,2017,-38.0
+United Kingdom,Labour,Left,2019,-34.0
+United Kingdom,Conservatives,Right,1983,24.0
+United Kingdom,Conservatives,Right,1992,17.0
+United Kingdom,Conservatives,Right,1997,17.0
+United Kingdom,Conservatives,Right,2010,8.0
+United Kingdom,Conservatives,Right,2017,20.0
+United Kingdom,Conservatives,Right,2019,22.0
+United States,Democrats,Left,1980,-2.0
+United States,Democrats,Left,1992,-6.0
+United States,Democrats,Left,2004,-14.0
+United States,Democrats,Left,2012,-22.0
+United States,Democrats,Left,2020,-28.0
+United States,Republicans,Right,1980,16.0
+United States,Republicans,Right,1992,18.0
+United States,Republicans,Right,2004,24.0
+United States,Republicans,Right,2012,30.0
+United States,Republicans,Right,2020,33.0
+Germany,SPD,Left,1980,-18.0
+Germany,SPD,Left,1998,-12.0
+Germany,SPD,Left,2013,-20.0
+Germany,SPD,Left,2021,-24.0
+Germany,CDU/CSU,Right,1980,12.0
+Germany,CDU/CSU,Right,1998,10.0
+Germany,CDU/CSU,Right,2013,6.0
+Germany,CDU/CSU,Right,2021,4.0
+Germany,Gruene,Left,1987,-30.0
+Germany,Gruene,Left,2002,-24.0
+Germany,Gruene,Left,2021,-28.0
+Germany,Linke/PDS,Left,1990,-40.0
+Germany,Linke/PDS,Left,2009,-38.0
+Germany,Linke/PDS,Left,2021,-42.0
+Germany,AfD,Right,2017,32.0
+Germany,AfD,Right,2021,30.0

@@ -1,0 +1,16 @@
+# Landmark US social / rights policy by administration (descriptive, not a statistic).
+# Illustrates the DIRECTION of social change under left- vs right-leaning tenures.
+# Compiled from standard legislative history. "lean" = governing tendency of the action.
+year,president,party,policy,domain,lean
+1935,Roosevelt,Democratic,"Social Security Act",Social insurance,Left
+1938,Roosevelt,Democratic,"Fair Labor Standards Act (min wage, 40-hr week)",Labor,Left
+1964,Johnson,Democratic,"Civil Rights Act",Civil rights,Left
+1965,Johnson,Democratic,"Medicare & Medicaid; Voting Rights Act",Health/rights,Left
+1969,Nixon,Republican,"EPA created; Clean Air Act expansion (1970)",Environment,Mixed
+1981,Reagan,Republican,"Tax cuts; welfare & social-spending retrenchment",Fiscal/welfare,Right
+1990,GHW Bush,Republican,"Americans with Disabilities Act",Civil rights,Mixed
+1996,Clinton,Democratic,"Welfare reform (PRWORA, w/ GOP Congress); DOMA",Welfare,Right
+2003,GW Bush,Republican,"Medicare Part D (drug benefit); tax cuts",Health/fiscal,Mixed
+2010,Obama,Democratic,"Affordable Care Act (health-insurance expansion)",Health,Left
+2017,Trump,Republican,"Tax Cuts and Jobs Act (top rate 39.6->37%)",Fiscal,Right
+2022,Biden,Democratic,"Inflation Reduction Act (climate/health spending)",Environment/health,Left

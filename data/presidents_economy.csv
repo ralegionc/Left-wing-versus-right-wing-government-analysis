@@ -1,0 +1,21 @@
+# US economic performance by president (real BLS/BEA data).
+# Sources: Wikipedia "U.S. economic performance by presidential party" tables, drawn from
+#   Bureau of Labor Statistics (nonfarm employment, unemployment) and Bureau of Economic
+#   Analysis (real GDP). Biden GDP is a post-study BEA figure (2021-2024 avg, author-added).
+# gdp_growth = avg annual real GDP growth (%); job_growth = annual % change nonfarm payrolls;
+# unemp_change = unemployment rate change over presidency (pp, start to end).
+president,party,start,end,gdp_growth,job_growth,unemp_change
+Truman,Democratic,1949,1953,4.88,2.49,-1.4
+Eisenhower,Republican,1953,1961,3.03,0.86,3.7
+Kennedy,Democratic,1961,1963,4.35,2.30,-0.9
+Johnson,Democratic,1963,1969,5.30,3.80,-2.3
+Nixon,Republican,1969,1974,3.50,2.25,2.1
+Ford,Republican,1974,1977,1.55,1.08,2.0
+Carter,Democratic,1977,1981,3.27,3.06,0.0
+Reagan,Republican,1981,1989,3.48,2.06,-2.1
+GHW Bush,Republican,1989,1993,2.24,0.61,1.9
+Clinton,Democratic,1993,2001,3.88,2.40,-3.1
+GW Bush,Republican,2001,2009,2.21,0.13,3.6
+Obama,Democratic,2009,2017,1.67,1.04,-3.1
+Trump,Republican,2017,2021,1.42,-0.51,1.7
+Biden,Democratic,2021,2025,3.20,2.68,-2.5

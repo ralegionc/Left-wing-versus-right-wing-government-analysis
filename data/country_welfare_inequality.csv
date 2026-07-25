@@ -1,0 +1,27 @@
+# Cross-country: public social spending (% GDP) vs post-tax-transfer income inequality (Gini)
+# Social spending: OECD Social Expenditure Database (SOCX), public spending, ~2022 (% of GDP).
+#   https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html
+# Gini (disposable income, post taxes & transfers): OECD Income Distribution Database, ~2021.
+#   https://www.oecd.org/en/data/indicators/income-inequality.html
+# welfare_regime: Esping-Andersen typology (1990) extended (Social-democratic / Conservative / Liberal / Mediterranean).
+country,social_spending_pct_gdp,gini_disposable,welfare_regime
+France,31.6,0.292,Conservative
+Finland,29.8,0.269,Social-democratic
+Belgium,29.0,0.264,Conservative
+Denmark,26.2,0.280,Social-democratic
+Italy,30.1,0.330,Mediterranean
+Austria,29.5,0.272,Conservative
+Sweden,26.1,0.286,Social-democratic
+Germany,26.7,0.297,Conservative
+Norway,26.0,0.263,Social-democratic
+Spain,28.4,0.320,Mediterranean
+Netherlands,24.0,0.298,Conservative
+Portugal,24.5,0.318,Mediterranean
+Japan,24.9,0.334,Conservative
+Canada,24.0,0.280,Liberal
+United Kingdom,22.1,0.355,Liberal
+United States,22.7,0.375,Liberal
+Australia,20.5,0.318,Liberal
+Ireland,13.4,0.279,Liberal
+Korea,14.8,0.331,Liberal
+Mexico,7.4,0.420,Liberal
